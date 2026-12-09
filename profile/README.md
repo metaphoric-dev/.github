@@ -1,6 +1,6 @@
 # metaphoric-dev
 
-**Systems engineering · AI agents · Compilers · Performant infrastructure**
+**Systems engineering · AI agents · Performant infrastructures**
 
 [GitHub @metaphoric-dev](https://github.com/metaphoric-dev) · [X @metaphoric_dev](https://x.com/metaphoric_dev) · [GoSuda](https://github.com/gosuda)
 
@@ -38,5 +38,3 @@ These links identify projects to which I have contributed; they do not imply sol
 Some earlier work was recorded under [@metaphorics](https://github.com/metaphorics), GitHub user ID `152830360`. The current account is [@metaphoric-dev](https://github.com/metaphoric-dev), user ID `161434094`.
 
 The contribution archive is reconstructed from public GitHub records rather than a single account activity feed. [Evidence and attribution rules](https://github.com/metaphoric-dev/.github/blob/main/EVIDENCE.md) describe its scope and limitations.
-
-[Current pull requests](https://github.com/pulls?q=is%3Apr+author%3Ametaphoric-dev) · [Current issues](https://github.com/issues?q=is%3Aissue+author%3Ametaphoric-dev)
