@@ -1,6 +1,6 @@
 # metaphoric-dev
 
-**Systems engineering · AI agents · Compilers · Low-latency infrastructure**
+**Systems engineering · AI agents · Compilers · Performant infrastructure**
 
 [GitHub @metaphoric-dev](https://github.com/metaphoric-dev) · [X @metaphoric_dev](https://x.com/metaphoric_dev) · [GoSuda](https://github.com/gosuda)
 
