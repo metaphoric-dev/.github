@@ -16,8 +16,6 @@ I work on software that needs explicit invariants, controlled failure modes, and
 | Sandboxing | [gvx](https://github.com/gfire-sigs/gvx) | Guest isolation, runtime behavior, and network controls |
 | Code quality | [gglint](https://github.com/gosuda/gglint), [sloplint](https://github.com/gosuda/sloplint), [dstack-skills](https://github.com/gosuda/dstack-skills) | Static analysis, CI, and maintainable agent-assisted engineering |
 
-These links identify projects to which I have contributed; they do not imply sole authorship.
-
 ## External Contributions
 
 - [oh-my-pi](https://github.com/can1357/oh-my-pi/commit/57e912e4629ed7d0da96ed6d72adaa5b87deaca4): Early day stablizations and various proposed functionalities PRs are merged.
