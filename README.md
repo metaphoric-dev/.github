@@ -20,7 +20,7 @@ These links identify projects to which I have contributed; they do not imply sol
 
 ## Selected external contributions
 
-- [oh-my-pi](https://github.com/can1357/oh-my-pi/commit/57e912e4629ed7d0da96ed6d72adaa5b87deaca4): Markdown rendering and caching work.
+- [oh-my-pi](https://github.com/can1357/oh-my-pi/commit/57e912e4629ed7d0da96ed6d72adaa5b87deaca4): Early day stablizations and various proposed functionalities PRs are merged.
 - [grpc-rust](https://github.com/grpc/grpc-rust/commit/faeac4df6f747b23eab04a6ae5e9cb2f0269044e): gRPC implementation work.
 - [Warp](https://github.com/warpdotdev/warp/commit/8a30a37ff2f266ac1f264b9a9a0a19ac5a216117): Terminal integration work.
 - [ast-grep-mcp](https://github.com/ast-grep/ast-grep-mcp/pull/5): A merged upstream pull request.
