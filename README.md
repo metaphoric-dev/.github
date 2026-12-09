@@ -6,7 +6,7 @@
 
 I work on software that needs explicit invariants, controlled failure modes, and predictable performance. My projects cover agent architectures, language tooling, protocol implementations, runtime isolation, and developer infrastructure. My main languages are Rust, Go, TypeScript, and Python.
 
-## Selected work
+## My Works
 
 | Focus | Projects | Engineering concerns |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ I work on software that needs explicit invariants, controlled failure modes, and
 
 These links identify projects to which I have contributed; they do not imply sole authorship.
 
-## Selected external contributions
+## External Contributions
 
 - [oh-my-pi](https://github.com/can1357/oh-my-pi/commit/57e912e4629ed7d0da96ed6d72adaa5b87deaca4): Early day stablizations and various proposed functionalities PRs are merged.
 - [grpc-rust](https://github.com/grpc/grpc-rust/commit/faeac4df6f747b23eab04a6ae5e9cb2f0269044e): gRPC implementation work.
