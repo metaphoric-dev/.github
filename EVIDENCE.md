@@ -25,6 +25,5 @@ The previous account also had 181 additional coauthor-only commit credits and 19
 - [grpc-rust authored contribution](https://github.com/grpc/grpc-rust/commit/faeac4df6f747b23eab04a6ae5e9cb2f0269044e)
 - [Warp authored contribution](https://github.com/warpdotdev/warp/commit/8a30a37ff2f266ac1f264b9a9a0a19ac5a216117)
 - [ast-grep-mcp merged PR](https://github.com/ast-grep/ast-grep-mcp/pull/5)
-- [Codex submitted PR](https://github.com/openai/codex/pull/3655)
 
 The public personal profile README mechanism is not activated by a repository named `.github` owned by an individual account. GitHub displays an individual's profile README when a public repository is named after the username, for example `metaphoric-dev/metaphoric-dev`, and contains a root `README.md`. This repository is prepared for the exact requested path `metaphoric-dev/.github`.
