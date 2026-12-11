@@ -23,7 +23,7 @@ I work on software that needs explicit invariants, controlled failure modes, and
 - [Warp](https://github.com/warpdotdev/warp/commit/8a30a37ff2f266ac1f264b9a9a0a19ac5a216117): Terminal integration work; merged.
 - [ast-grep-mcp](https://github.com/ast-grep/ast-grep-mcp/pull/5): A merged upstream pull request.
 
-## Engineering principles
+## My Engineering Philosophy
 
 - Model the problem before adding abstractions.
 - State preconditions and invariants. Verify observable behavior.
